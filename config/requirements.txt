@@ -11,7 +11,7 @@ gumicorn==23.0.4
 gunicorn==26.0.0
 idna==3.18
 packaging==26.2
-pillow==12.2.0
+pillow==12.3.0
 psycopg2-binary==2.9.12
 PyJWT==2.12.1
 python-decouple==3.8
